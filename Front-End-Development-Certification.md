@@ -11,3 +11,5 @@ To obtain your certificate, you will need to do the following:
 1. Complete all of our current Advanced Front End Projects
 
 Once you've completed all of the above, you can complete our "Claim your Front End Development Certification" challenge, which will require you to sign freeCodeCamp's Academic Honesty Pledge. They will instantly issue your verified certification, which will become accessible from your portfolio page.
+
+First up are the HTML5 and CSS Challenges. 
